@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <title>麦ちゃんプロフィール - むぎちゃんのわんこ日記</title>
+    <link rel="stylesheet" href="css/mystyle.css">
+</head>
+
+<body>
+    <header>
+        <h1>むぎちゃんのわんこ日記</h1>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">トップ</a></li>
+                <li><a href="index.html#daily">日常日記</a></li>
+                <li><a href="index.html#gallery">フォトギャラリー</a></li>
+                <li><a href="index.html#profile">プロフィール</a></li>
+                <li><a href="index.html#history">更新履歴</a></li>
+                <li><a href="contents1.html">日記1</a></li>
+                <li><a href="contents2.html">日記2</a></li>
+                <li><a href="contents3.html">日記3</a></li>
+            </ul>
+        </nav>
+        <img src="image/image2.jpeg" alt="むぎちゃんのロゴ" class="logo-img">
+    </header>
+    <div class="clearfix"></div>
+
+    <article>
+        <nav class="breadcrumb">
+            <ul>
+                <li><a href="index.html">トップページ</a></li>
+                <li><a href="index.html#profile">プロフィール</a></li>
+                <li>麦ちゃんのプロフィール</li>
+            </ul>
+        </nav>
+
+        <h2>麦ちゃんプロフィール</h2>
+        <p class="intro-text">麦ちゃんの性格や特長、日々の暮らしを紹介するページです。お世話や好きなことを知りたい方におすすめの内容です。</p>
+
+        <section class="diary-entry">
+            <h3>基本情報</h3>
+            <img src="image/image2.jpeg" alt="プロフィール写真" class="float-left">
+            <p>
+                名前：麦ちゃん
+                <br>
+                犬種：タイニープードル
+                <br>
+                誕生日：2024年3月15日
+                <br>
+                性格：穏やかで好奇心旺盛、家族と遊ぶのが大好き
+            </p>
+            <p>
+                麦ちゃんはとても人なつこく、初対面の人にもそっと近づいて挨拶します。好奇心が強いため、新しい場所でもすぐに慣れるタイプです。
+            </p>
+            <div class="clearfix"></div>
+        </section>
+
+        <section class="diary-entry">
+            <h3>好きなものと苦手なもの</h3>
+            <p>
+                麦ちゃんの好きなものと、少し気にすることをまとめました。
+            </p>
+            <ul class="favorite-list">
+                <li>ふわふわのぬいぐるみ</li>
+                <li>おやつタイムのチキンジャーキー</li>
+                <li>家族とのお散歩</li>
+                <li>昼寝の時間</li>
+                <li>ブラッシング</li>
+            </ul>
+            <p>
+                苦手なことは大きな音や、急に近づいてくる大きな犬です。それでも慣れると元気に遊べるようになります。
+            </p>
+        </section>
+
+        <section class="diary-entry">
+            <h3>日々のケア</h3>
+            <img src="image/image3.jpeg" alt="お手入れ中の麦ちゃん" class="float-right">
+            <p>
+                麦ちゃんは毎日のブラッシングと週1回の耳掃除を欠かさず行っています。被毛が柔らかく、抜け毛を軽減するためにも丁寧なケアが大切です。
+            </p>
+            <p>
+                健康管理として、体重チェックや爪切りも定期的に行っています。これらの習慣が麦ちゃんの元気を支えています。
+            </p>
+            <div class="clearfix"></div>
+        </section>
+
+        <section class="diary-entry">
+            <h3>プロフィールまとめ</h3>
+            <p>このページのポイント：</p>
+            <ul class="check-list">
+                <li>麦ちゃんの基本情報を紹介</li>
+                <li>好きなものと苦手なものを記載</li>
+                <li>毎日のケアと健康管理をまとめ</li>
+                <li>プロフィールから麦ちゃんの性格がわかる</li>
+            </ul>
+            <p>
+                これからも麦ちゃんの成長に合わせてプロフィールを更新していきます。新しい情報があれば、このページで随時紹介します。
+            </p>
+        </section>
+    </article>
+
+    <div class="to-top-container">
+        <a href="#" class="to-top-btn" title="ページの先頭へ">▲ 先頭へ戻る</a>
+    </div>
+
+    <footer>
+        <p class="validator-links">
+            <a href="https://validator.w3.org/nu/#file" target="_blank" rel="noopener noreferrer">HTML Validator</a>
+            |
+            <a href="https://jigsaw.w3.org/css-validator/" target="_blank" rel="noopener noreferrer">CSS Validator</a>
+        </p>
+        <small>&copy; 2026 Mugi dog Website.</small>
+    </footer>
+
+    <script>
+        const toTopBtn = document.querySelector('.to-top-btn');
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 300) {
+                toTopBtn.style.opacity = '1';
+                toTopBtn.style.pointerEvents = 'auto';
+            } else {
+                toTopBtn.style.opacity = '0.5';
+                toTopBtn.style.pointerEvents = 'none';
+            }
+        });
+
+        toTopBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <title>麦ちゃんフォトギャラリー - むぎちゃんのわんこ日記</title>
+    <link rel="stylesheet" href="css/mystyle.css">
+</head>
+
+<body>
+    <header>
+        <h1>むぎちゃんのわんこ日記</h1>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">トップ</a></li>
+                <li><a href="index.html#daily">日常日記</a></li>
+                <li><a href="index.html#gallery">フォトギャラリー</a></li>
+                <li><a href="index.html#profile">プロフィール</a></li>
+                <li><a href="index.html#history">更新履歴</a></li>
+                <li><a href="contents1.html">日記1</a></li>
+                <li><a href="contents2.html">日記2</a></li>
+                <li><a href="contents3.html">日記3</a></li>
+            </ul>
+        </nav>
+        <img src="image/image2.jpeg" alt="むぎちゃんのロゴ" class="logo-img">
+    </header>
+    <div class="clearfix"></div>
+
+    <article>
+        <nav class="breadcrumb">
+            <ul>
+                <li><a href="index.html">トップページ</a></li>
+                <li><a href="index.html#gallery">フォトギャラリー</a></li>
+                <li>2026年6月23日のギャラリー</li>
+            </ul>
+        </nav>
+
+        <h2>新しいフォトギャラリー</h2>
+        <p class="intro-text">麦ちゃんの最新の写真を紹介するページです。散歩やおうち時間の表情を中心に、かわいい瞬間を掲載します。</p>
+
+        <section class="diary-entry">
+            <h3>最近のお気に入り写真</h3>
+            <img src="image/image3.jpeg" alt="ギャラリー写真1" class="float-right">
+            <p>
+                最近撮影した写真の中から、特にお気に入りの一枚を紹介します。麦ちゃんが元気よく走る姿や、ボールを追いかける表情が印象的でした。
+                写真はいつも自然光の下で撮影し、麦ちゃんのやわらかな毛並みがきれいに見えるように工夫しています。
+            </p>
+            <p>
+                カメラを構えるとき、麦ちゃんが少し恥ずかしそうにこちらを見る瞬間が好きです。そんな瞬間を大切に、これからもたくさんの写真を残していきます。
+            </p>
+            <div class="clearfix"></div>
+        </section>
+
+        <section class="diary-entry">
+            <h3>撮影スポット紹介</h3>
+            <img src="image/image2.jpeg" alt="ギャラリー写真2" class="float-left">
+            <p>
+                撮影におすすめの場所をピックアップしました。広い芝生の公園や、小さな花が咲く散歩道など、麦ちゃんがリラックスできるスポットです。
+                場所ごとに色合いや光の入り方が異なるため、その日の雰囲気に合わせた撮影が楽しめます。
+            </p>
+            <p>
+                なるべく自然に見えるように、麦ちゃんのペースに合わせて撮影を進めています。外で撮るときは、周りの環境にも配慮しながら撮影しています。
+            </p>
+            <div class="clearfix"></div>
+        </section>
+
+        <section class="diary-entry">
+            <h3>ギャラリーの注目ポイント</h3>
+            <p>今回のフォトギャラリーで紹介する主要項目：</p>
+            <ul class="favorite-list">
+                <li>季節ごとの散歩風景</li>
+                <li>おすわりポーズのベストショット</li>
+                <li>お気に入りのおもちゃと遊ぶ姿</li>
+                <li>おやつタイムの笑顔</li>
+                <li>家族と一緒のスナップ</li>
+            </ul>
+            <p>
+                すべての写真は麦ちゃんの自然な姿を大切にしており、無理にポーズを取らせないようにしています。
+                そのため、見ている方にも麦ちゃんの普段の愛らしさが伝わるはずです。
+            </p>
+        </section>
+
+        <section class="diary-entry final-message">
+            <h3>これからの写真更新</h3>
+            <p>
+                定期的に新しい写真を追加していきます。次回は、梅雨の合間に撮影した室内でのかわいい瞬間をお届けする予定です。
+                どうぞお楽しみにしていてください。</p>
+        </section>
+    </article>
+
+    <div class="to-top-container">
+        <a href="#" class="to-top-btn" title="ページの先頭へ">▲ 先頭へ戻る</a>
+    </div>
+
+    <footer>
+        <p class="validator-links">
+            <a href="https://validator.w3.org/nu/#file" target="_blank" rel="noopener noreferrer">HTML Validator</a>
+            |
+            <a href="https://jigsaw.w3.org/css-validator/" target="_blank" rel="noopener noreferrer">CSS Validator</a>
+        </p>
+        <small>&copy; 2026 Mugi dog Website.</small>
+    </footer>
+
+    <script>
+        const toTopBtn = document.querySelector('.to-top-btn');
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 300) {
+                toTopBtn.style.opacity = '1';
+                toTopBtn.style.pointerEvents = 'auto';
+            } else {
+                toTopBtn.style.opacity = '0.5';
+                toTopBtn.style.pointerEvents = 'none';
+            }
+        });
+
+        toTopBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+
+</html>
