@@ -103,6 +103,32 @@ h2{
     font-size: large;
 }
 
+.update-note{
+    margin: 12px 0 20px;
+    padding: 10px 14px;
+    background-color: rgba(255, 242, 230, 0.9);
+    border-left: 4px solid #d2691e;
+    border-radius: 6px;
+    font-weight: 600;
+    color: #6b5344;
+}
+
+.update-note a{
+    color: #8b4513;
+    text-decoration: underline;
+}
+
+.link-label{
+    display: inline-block;
+    margin: 0 0 18px;
+    font-weight: 700;
+}
+
+.highlight{
+    color: #c26a2d;
+    font-weight: 700;
+}
+
 .logo-img{
     float: left;
     width: 240px;
