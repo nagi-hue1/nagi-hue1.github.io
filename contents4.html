@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <title>麦ちゃん日記4 - むぎちゃんのわんこ日記</title>
+    <link rel="stylesheet" type="text/css" href="css/mystyle.css">
+</head>
+
+<body>
+    <header>
+        <h1>むぎちゃんのわんこ日記</h1>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">トップ</a></li>
+                <li><a href="index.html#daily">日常日記</a></li>
+                <li><a href="index.html#gallery">フォトギャラリー</a></li>
+                <li><a href="index.html#profile">プロフィール</a></li>
+                <li><a href="index.html#history">更新履歴</a></li>
+                <li><a href="contents1.html">日記1</a></li>
+                <li><a href="contents2.html">日記2</a></li>
+                <li><a href="contents3.html">日記3</a></li>
+                <li><a href="contents4.html">日記4</a></li>
+            </ul>
+        </nav>
+        <img src="image/image2.jpeg" alt="むぎちゃんのロゴ" class="logo-img" id="pagetop">
+    </header>
+    <div class="clearfix"></div>
+
+    <article>
+        <nav class="breadcrumb">
+            <ul>
+                <li><a href="index.html">トップページ</a></li>
+                <li><a href="contents4.html">日記4</a></li>
+                <li>2026年7月23日の新しい日記</li>
+            </ul>
+        </nav>
+
+        <h2>日記4：夏の朝のお散歩</h2>
+        <p class="intro-text">このページは最新の更新日記です。夏の散歩の様子や、今日の麦ちゃんのかわいい瞬間をお届けします。</p>
+
+        <label class="link-label"><a href="#new-update">最新日記へ移動</a></label>
+
+        <section class="diary-entry" id="new-update">
+            <h3>新しい日記：朝の涼しい散歩</h3>
+            <img src="image/image4.jpeg" alt="麦ちゃんの新しい写真1" class="float-left">
+            <p>
+                7月23日の朝、涼しい時間帯に散歩をしました。麦ちゃんはとても元気で、いつもよりも長い距離を歩きました。
+                朝日が柔らかく差し込む中、麦ちゃんはしっぽを振りながら楽しそうに歩いていました。
+            </p>
+            <p>
+                新しい散歩コースでは、静かな川沿いの道や木陰のある遊歩道を通り、夏でも快適に過ごせるように工夫しています。
+                気分転換にもなり、麦ちゃんも満足そうでした。
+            </p>
+            <img src="image/image5.jpeg" alt="麦ちゃんの新しい写真2" class="float-right">
+            <p>
+                今回の新しい日記では、散歩の様子だけでなく、休憩中に撮影した自然な表情も紹介します。
+                これからも週1回のペースで、新しい日記を更新していく予定です。
+            </p>
+            <div class="clearfix"></div>
+            <p class="back-to-top-link"><a href="#pagetop">先頭へ戻る</a></p>
+        </section>
+
+        <section class="diary-entry">
+            <h3>夏のケアメモ</h3>
+            <p>
+                夏は暑さ対策が重要です。麦ちゃんが快適に過ごせるように、日中は直射日光を避けて散歩時間を調整しています。
+                また、こまめな水分補給と休憩を忘れないようにしています。
+            </p>
+            <p>
+                家では冷房を上手に使い、涼しい場所で休めるようにベッドの位置も工夫しています。
+                これからも健康に気をつけながら、楽しいお散歩を続けていきます。
+            </p>
+        </section>
+    </article>
+
+    <div class="to-top-container">
+        <a href="#" class="to-top-btn" title="ページの先頭へ">▲ 先頭へ戻る</a>
+    </div>
+
+    <footer>
+        <p class="validator-links">
+            <a href="https://validator.w3.org/nu/#file" target="_blank" rel="noopener noreferrer">HTML Validator</a>
+            |
+            <a href="https://jigsaw.w3.org/css-validator/" target="_blank" rel="noopener noreferrer">CSS Validator</a>
+        </p>
+        <small>&copy; 2026 Mugi dog Website.</small>
+    </footer>
+
+    <script>
+        const toTopBtn = document.querySelector('.to-top-btn');
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 300) {
+                toTopBtn.style.opacity = '1';
+                toTopBtn.style.pointerEvents = 'auto';
+            } else {
+                toTopBtn.style.opacity = '0.5';
+                toTopBtn.style.pointerEvents = 'none';
+            }
+        });
+
+        toTopBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+
+</html>
