@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <title>麦ちゃん日記5 - むぎちゃんのわんこ日記</title>
+    <link rel="stylesheet" type="text/css" href="css/mystyle.css">
+</head>
+
+<body>
+    <header>
+        <h1>むぎちゃんのわんこ日記</h1>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">トップ</a></li>
+                <li><a href="index.html#daily">日常日記</a></li>
+                <li><a href="index.html#gallery">フォトギャラリー</a></li>
+                <li><a href="index.html#profile">プロフィール</a></li>
+                <li><a href="index.html#history">更新履歴</a></li>
+                <li><a href="contents1.html">日記1</a></li>
+                <li><a href="contents2.html">日記2</a></li>
+                <li><a href="contents3.html">日記3</a></li>
+                <li><a href="contents4.html">日記4</a></li>
+                <li><a href="contents5.html">日記5</a></li>
+            </ul>
+        </nav>
+        <img src="image/image2.jpeg" alt="むぎちゃんのロゴ" class="logo-img" id="pagetop">
+    </header>
+    <div class="clearfix"></div>
+
+    <article>
+        <nav class="breadcrumb">
+            <ul>
+                <li><a href="index.html">トップページ</a></li>
+                <li><a href="contents5.html">日記5</a></li>
+                <li>2026年7月30日の新しい日記</li>
+            </ul>
+        </nav>
+
+        <h2>日記5：今日はおうちでのリラックスタイム</h2>
+        <p class="intro-text">今日は新しい写真で日記5を更新しました。おうちの中で過ごす麦ちゃんのかわいい表情と、ゆったりした時間をまとめています。</p>
+
+        <label class="link-label"><a href="#new-update">最新日記へ移動</a></label>
+
+        <section class="diary-entry" id="new-update">
+            <h3>新しい日記：おうちでのんびり過ごした一日</h3>
+            <img src="image/IMG_0002.JPG" alt="麦ちゃんのリラックスした写真1" class="float-left small-photo">
+            <p>
+                7月30日はおうちでゆったり過ごしました。麦ちゃんはお気に入りのラグの上で、ふわふわの毛並みをのびのびと伸ばしています。
+                今日は特別に朝からずっと穏やかな表情でした。
+            </p>
+            <p>
+                ゆっくり眠ったあと、テーブルのそばでおやつを待つ姿がとてもかわいらしかったです。
+                ひとつひとつのしぐさが、家族みんなの癒しになっています。
+            </p>
+            <img src="image/IMG_0003.JPG" alt="麦ちゃんのリラックスした写真2" class="float-right">
+            <p>
+                午後は、好きなぬいぐるみと一緒にお昼寝タイム。麦ちゃんはいつも通り、のんびりとした時間を楽しんでいました。
+                毛並みがふんわりとして、ぬいぐるみみたいなかわいさです。
+            </p>
+            <p>
+                今日の午後も麦ちゃんは安らかに過ごしていました。のんびりした時間を一緒に感じられるような、ゆったりとした一日でした。
+                これからも、麦ちゃんの日常を丁寧に記録していきます。
+            </p>
+            <div class="clearfix"></div>
+            <p class="back-to-top-link"><a href="#pagetop">先頭へ戻る</a></p>
+        </section>
+
+        <section class="diary-entry">
+            <h3>今日のふりかえり</h3>
+            <p>
+                今日はおうちでゆったりした一日でした。麦ちゃんのリラックスした表情を見ると、見ているこちらまでほっとします。
+                これからも、日々の小さな幸せを大切にしながら日記を続けていきます。
+            </p>
+            <ul class="check-list">
+                <li>朝のリラックスタイムを記録</li>
+                <li>午後のおやつタイムを紹介</li>
+                <li>新しい写真3枚を掲載</li>
+                <li>次回も週1回の更新を目指す</li>
+            </ul>
+        </section>
+    </article>
+
+    <div class="to-top-container">
+        <a href="#" class="to-top-btn" title="ページの先頭へ">▲ 先頭へ戻る</a>
+    </div>
+
+    <footer>
+        <p class="validator-links">
+            <a href="https://validator.w3.org/nu/#file" target="_blank" rel="noopener noreferrer">HTML Validator</a>
+            |
+            <a href="https://jigsaw.w3.org/css-validator/" target="_blank" rel="noopener noreferrer">CSS Validator</a>
+        </p>
+        <small>&copy; 2026 Mugi dog Website.</small>
+    </footer>
+
+    <script>
+        const toTopBtn = document.querySelector('.to-top-btn');
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 300) {
+                toTopBtn.style.opacity = '1';
+                toTopBtn.style.pointerEvents = 'auto';
+            } else {
+                toTopBtn.style.opacity = '0.5';
+                toTopBtn.style.pointerEvents = 'none';
+            }
+        });
+
+        toTopBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+
+</html>
